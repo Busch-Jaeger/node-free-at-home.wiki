@@ -799,6 +799,8 @@ For complex parameter settings you have to option to divide the
 configuration into separate consecutive steps by using a wizard.
 A wizard can create and/or edit entries of a single parameter group.
 
+> **NOTE:** You can only create entries for parameter groups that have the `"multiple": true` flag set.
+
 The basic structure of the wizards configuration is like this:
 
 ```json
